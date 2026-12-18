@@ -1,0 +1,6 @@
+[
+  { "file": "screenshots/1-title.jpg", "url": "/?shot=title&seed=7" },
+  { "file": "screenshots/2-duel.jpg", "url": "/?shot=duel&seed=7" },
+  { "file": "screenshots/3-campaign.jpg", "url": "/?shot=campaign&seed=7" },
+  { "file": "screenshots/4-end.jpg", "url": "/?shot=end&seed=7" }
+]
